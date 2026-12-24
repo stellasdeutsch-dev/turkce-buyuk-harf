@@ -717,7 +717,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .price1 .ghost{position:absolute;right:-4%;top:-10%;font:700 clamp(150px,40vw,300px)/.8 var(--f);color:rgba(22,22,22,.07);pointer-events:none;letter-spacing:-.05em}
 .price1 h3{margin:0;font:800 clamp(28px,8vw,44px)/1 var(--f);text-transform:uppercase;position:relative}
 .price1 .amt{font:700 clamp(84px,24vw,140px)/.9 var(--f);letter-spacing:-.05em;margin:16px 0 6px;position:relative}
-.price1 .amt small{font:700 16px/1 var(--f);letter-spacing:0;margin-left:6px}
+.price1 .amt small{font:700 16px/1 var(--f);letter-spacing:0;margin-left:6px;white-space:nowrap}
+@media(max-width:560px){.price1 .amt small{display:block;margin:10px 0 0}}
 .price1 ul{list-style:none;margin:16px 0 0;padding:0;position:relative}
 .price1 li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid rgba(22,22,22,.15);font:600 15px/1.4 var(--f)}
 .price1 li .ic{font-size:18px;margin-top:2px}
@@ -1215,8 +1216,8 @@ footer{padding-bottom:110px}
 </section>
 
 <div class="band-wrap" aria-hidden="true"><div class="band"><div class="track">
-  <span>Турецкий без воды <svg class="burst"><use href="#star4"/></svg> <em class="bub">alterna</em> <svg class="burst"><use href="#star4"/></svg> A0 → C1 <svg class="burst"><use href="#star4"/></svg> $30 навсегда <svg class="burst"><use href="#star4"/></svg></span>
-  <span>Турецкий без воды <svg class="burst"><use href="#star4"/></svg> <em class="bub">alterna</em> <svg class="burst"><use href="#star4"/></svg> A0 → C1 <svg class="burst"><use href="#star4"/></svg> $30 навсегда <svg class="burst"><use href="#star4"/></svg></span>
+  <span>Турецкий без воды <svg class="burst"><use href="#star4"/></svg> <em class="bub">alterna</em> <svg class="burst"><use href="#star4"/></svg> A0 → C1 <svg class="burst"><use href="#star4"/></svg> 30 € навсегда <svg class="burst"><use href="#star4"/></svg></span>
+  <span>Турецкий без воды <svg class="burst"><use href="#star4"/></svg> <em class="bub">alterna</em> <svg class="burst"><use href="#star4"/></svg> A0 → C1 <svg class="burst"><use href="#star4"/></svg> 30 € навсегда <svg class="burst"><use href="#star4"/></svg></span>
 </div></div></div>
 
 <!-- PLATFORM (AD) -->
@@ -1255,7 +1256,7 @@ footer{padding-bottom:110px}
         <li><svg class="ic"><use href="#i-library"/></svg>1716 фильмов, книг, мультиков и подкастов уже разложены по уровню</li>
         <li><svg class="ic"><use href="#i-stethoscope"/></svg>Тренажёры диалогов: врач, банк, магазин, детский сад</li>
         <li><svg class="ic"><use href="#i-graduation-cap"/></svg>32 блока к экзаменам от A1 до C1</li>
-        <li><svg class="ic"><use href="#i-infinity"/></svg>$30 один раз. Доступ навсегда</li>
+        <li><svg class="ic"><use href="#i-infinity"/></svg>30 € один раз. Доступ навсегда</li>
       </ul></div>
     </div>
 
@@ -1328,11 +1329,11 @@ footer{padding-bottom:110px}
     </div>
 
     <div class="price1 rv" id="price">
-      <span class="ghost" aria-hidden="true">$30</span>
+      <span class="ghost" aria-hidden="true">30 €</span>
       <div>
         <h3>Alterna Timur<br>A0 → C1</h3>
         <div class="pills"><span class="pill dark">Один раз</span><span class="pill dark">Доступ навсегда</span></div>
-        <div class="amt">$30<small>один платёж</small></div>
+        <div class="amt">30 €<small>один платёж</small></div>
       </div>
       <div>
         <ul>
@@ -1371,7 +1372,7 @@ footer{padding-bottom:110px}
 <footer><div class="wrap"><span>Alterna · турецкий без воды</span><span>Гайд · Büyük harf · 2026</span></div></footer>
 
 <div class="dock" id="dock" aria-hidden="true">
-  <p><b>$30</b>A0 → C1 · навсегда</p>
+  <p><b>30 €</b>A0 → C1 · навсегда</p>
   <a class="btn" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener" tabindex="-1">Приобрести доступ →</a>
 </div>
 
